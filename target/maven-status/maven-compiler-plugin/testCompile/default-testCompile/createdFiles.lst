@@ -1,0 +1,7 @@
+com\hotel\repository\EmployeRepositoryTest.class
+com\hotel\performance\EmployeSimulation.class
+com\hotel\service\ReservationServiceTest.class
+com\hotel\e2e\AbstractIntegrationTest.class
+com\hotel\service\FacturationServiceTest.class
+com\hotel\controller\EmployeControllerTest.class
+com\hotel\e2e\EmployeApiE2ETest.class
